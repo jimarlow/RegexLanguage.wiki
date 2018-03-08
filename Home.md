@@ -6,12 +6,10 @@ At [Clear View Training](www.clearviewtraining.com) we love little languages! Th
 
 2. Perform an action.
 
-3. Er... that's it!
-
 To create a new language:
 
 1. Subclass RegexDispatcher 
 
-2. In your new subclasses create a _sequence_ of methods (the order of the method in the class is important!) where each method is annotated with a regular expression. 
+2. In your new subclasses create a _sequence of methods_ where each method is annotated with a regular expression. The order in which the methods appear in the class is important!
 
 When your RegexDispatcher class encounters one of the regular expressions in a string passed to it, it executes the corresponding method. You can see a simple example of how it works in the __main__ of the RegexDispatcher.py file or you can take a look at the complete RPN Calculator example in RPNCalculator.py and RPNCalculatorUI.py.
