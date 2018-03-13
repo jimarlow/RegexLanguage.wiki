@@ -16,7 +16,9 @@ Note: the order in which the methods appear in your subclass is important becaus
 
 The RegexDispatcher uses Python 3 function annotations to associate a regular expression with a function as function metadata. This is much cleaner than having a big if statement in your code. Your RegexDispatcher subclass accepts a string, matches it against one of the regular expressions, then automatically calls the associated method. It does this by introspecting to find the method whose regular expression metadata matches the string. Simple! 
 
-You can see a minimal example of how to use RegexDispatcher subclasses in the __main__ of the RegexDispatcher.py file or you can take a look at the complete RPN Calculator example in RPNCalculator.py and RPNCalculatorUI.py. The RPN calculator implements a very useable reverse Polish notation calculator and provides a useful example of how you can implement simple stack-based languages in a RegexDispatcher subclass. The calculator has window has three panes which are (from left to right):
+You can see a minimal example of how to use RegexDispatcher subclasses in the __main__ of the RegexDispatcher.py file or you can take a look at the complete RPN Calculator example in RPNCalculator.py and RPNCalculatorUI.py. 
+
+The RPN calculator implements a very useable reverse Polish notation calculator and provides a useful example of how you can implement simple stack-based languages in a RegexDispatcher subclass. The calculator has window has three panes which are (from left to right):
 
 1. Input pane.
 
