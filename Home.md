@@ -18,7 +18,7 @@ The RegexDispatcher uses Python 3 function annotations to associate a regular ex
 
 You can see a minimal example of how to use RegexDispatcher subclasses in the __main__ of the RegexDispatcher.py file or you can take a look at the complete RPN Calculator example in RPNCalculator.py and RPNCalculatorUI.py. 
 
-The RPN calculator implements a very useable reverse Polish notation calculator and provides a useful example of how you can implement simple stack-based languages in a RegexDispatcher subclass. The calculator has window has three panes which are (from left to right):
+The RPN calculator implements a very useable reverse Polish notation calculator and provides a useful example of how you can implement simple stack-based languages in a RegexDispatcher subclass. The calculator window has three panes that are (from left to right):
 
 1. Input pane.
 
